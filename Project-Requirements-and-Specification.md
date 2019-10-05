@@ -1,3 +1,8 @@
+```
+# version
+1. 2019.10.05: ver 1.0 - project requirements and spec
+```
+
 # Members 
 - Koo Yunmo
 - Lee Mineun
