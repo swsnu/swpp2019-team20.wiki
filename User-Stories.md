@@ -25,7 +25,8 @@ Our service is different from the existing service mentioned above in the follow
 
 ----
 
-# User Story-
+# User Story
+
 ## Registering & User Information
 
 ### 1. Registering the Service
