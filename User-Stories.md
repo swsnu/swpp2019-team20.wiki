@@ -14,7 +14,7 @@ Since these problems destroy mutual relationships by making people lose trust wi
 
 ----
 
-#Competitive Landscape
+# Competitive Landscape
 
 
 The current mobile application <Dutch: Dutch Pay Calculator>’s purpose is to make people's Dutch pay process easier. However, this application only has the functionality of a simple calculator. In order to use this calculator, a user has to input the price at first hand. Also, because they do not store user data, each time a new transaction is registered, meaningless arbitrary names have to be given to derive the result. It is also the creditor's task to tell the borrowers how much to pay back. In order to notify the payment information and debt facts to borrowers, although this is not a formal service, people use KakaoTalk group chat a lot. After the lender invites borrowers in group chat, the lender tells how much each person should repay. Invited people send money and leave the group chat. This approach allows people to know who hasn't sent money yet and to give some force. However, people forget the fact that there was such a chat over time, and some people do not leave the chat even after paying back the money, so there is a lack of force.
