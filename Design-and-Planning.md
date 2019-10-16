@@ -37,7 +37,7 @@ The diagram above shows the specific fields in each table and the reference rela
 # Design Details
 ## Frontend Design
 
-![스크린샷 2019-10-17 오전 2 00 09](https://user-images.githubusercontent.com/17061663/66941499-f302b880-f081-11e9-915a-46fee482f85e.png)
+![스크린샷 2019-10-17 오전 5 48 14](https://user-images.githubusercontent.com/25783415/66957757-cbbbe380-f0a1-11e9-8653-5a1e09bb5411.png)
 
 ```
 Please update the diagram above
@@ -57,6 +57,31 @@ Please update the diagram above
 - onClickSubmit: Call Django signup API. After
 - onClickSignin
 
+#### (4) profile
+- onClickEdit: convert to edit mode  
+- onClickEditSubmit: call user information upload api and back to view mode 
+- onClickEditCancel: no change and back to view mode 
+- onClickCharge: pop up charge window and call deposit api, and update deposit 
+- checkUser: show my page or other users’ profile page depending on user id 
+
+#### (5) review
+- getReview: call get a review api and show information (e.g. comment, time, rating) 
+
+#### (6) review-list 
+- onClickReview: pop up window and show the specific clicked review 
+- onClickFilter: get user_id’s all review list and filter it by positive or negative 
+- onCheckFilterOption: update selected box interactively when user selects one of the two check-box option (positive or negative) 
+- onClickFilter: call filter function and show review list by selected option 
+
+#### (7) loan 
+- getLoan: call get a loan api and show information (e.g. members, position, data, average rating)
+
+#### (8) loan-list 
+- onClickLoan: pop up window and show the specific clicked loan 
+- onSelectSearchOption: expand select option and update selected box interactively when user clicks specific date 
+- onClickSearch: filter loan list by period 
+- onClickDelete: hide the loan on the level of interface 
+
 ### Frontend Subcomponents
 
 #### (1) header
@@ -72,7 +97,7 @@ Please update the diagram above
 - onChangeSearchBar
 - onClickSearchButton
 
-#### (4) user_entry
+#### (4) user-entry
 - getFavorite: get and show all of the favorite user entries of the currently authenticated user to the drop-down box
 - getAllUsers: get user list and filter it by the user-typed letter
 - addFavorite: when user click the star of a user entry(add favorite button), then add that user to the favorite list of the currently authenticated user.
