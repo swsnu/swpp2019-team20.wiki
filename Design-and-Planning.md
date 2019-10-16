@@ -37,7 +37,7 @@ The diagram above shows the specific fields in each table and the reference rela
 # Design Details
 ## Frontend Design
 
-![스크린샷 2019-10-17 오전 5 48 14](https://user-images.githubusercontent.com/25783415/66957757-cbbbe380-f0a1-11e9-8653-5a1e09bb5411.png)
+<img width="960" alt="component_table_ver7" src="https://user-images.githubusercontent.com/42795430/66965062-6244d080-f0b3-11e9-88d5-ede272ed4d98.png">
 
 ```
 Please update the diagram above
@@ -73,14 +73,28 @@ Please update the diagram above
 - onCheckFilterOption: update selected box interactively when user selects one of the two check-box option (positive or negative) 
 - onClickFilter: call filter function and show review list by selected option 
 
-#### (7) loan 
+#### (7) completed-loan 
 - getLoan: call get a loan api and show information (e.g. members, position, data, average rating)
 
-#### (8) loan-list 
+#### (8) completed-loan-list 
 - onClickLoan: pop up window and show the specific clicked loan 
 - onSelectSearchOption: expand select option and update selected box interactively when user clicks specific date 
 - onClickSearch: filter loan list by period 
 - onClickDelete: hide the loan on the level of interface 
+
+#### (9) loan-list 
+- onClickCreateLoan: show the loan-create page on the right side of the screen 
+
+#### (10) loan
+- getLoan: call get a loan api and show information (members, money status, date status) 
+- onClickShowLoanInfo: show detailed information of a loan on the right side of the screen
+
+#### (11) create-loan
+- onClickAddUser: add a user slot for who participated the loan
+- onClickRegisterLoan: register a loan
+
+ #### (12) loan-information
+- getLoan: call get a loan api and show detailed information
 
 ### Frontend Subcomponents
 
