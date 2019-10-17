@@ -141,12 +141,29 @@ Please update the diagram above
 The diagram above shows the whole API list of the service. All of the Django models will be made before the sprint#4, and we will make the Django views function that provides API to frontend when we make the corresponding pages.
 
 
-
-
 # Implementation Plan
 
+Since we wrote user stories classifying functions of the service, implementation plan is based on the user stories.
+It is largely divided into three parts; Account part about user’s account information, Loan part related to making and managing loans, and Credit part about credit evaluation between users.
+If tasks until Sprint 4 completes the basic structure, then Sprint 5 completes the basic specification, and Sprint 6 adds important additional features to complete development.  
+The diagram below shows what we have to implement, dependency among tasks, and which task will we carry out on each sprints. 
 
+<img width="1063" alt="implementation plan" src="https://user-images.githubusercontent.com/42795430/67028060-a8e30b00-f145-11e9-9d63-73760841a396.png">
 
+The detailed plan for each implementation phase is as follows.
+
+| Part | Feature | Difficulty | Time(Days) | Sprint | Asignee | Challenge |
+| ---- | ------- | ---------- | ---------- | ------ | ------- | --------- |
+| Account | registering the service | 1 | 1 | 2 | None | 
+| Loan | registering a loan | 4 | 3 | 3 | None |
+| Loan | viewing ongoing loans | 3 | 2 | 3 | None |
+| Loan | confirming payback completions | 5 | 5 | 3 | None | bidirectional network |
+| Credit | checking my credit | 1 | 1 | 4 | None |
+| Credit | rating other people's credit | 2 | 2 | 4 | None |
+| Loan | viewing completed loans | 2 | 1 | 5 | None |
+| Credit | checking other people's credit | 1 | 1 | 5 | None |
+| Account | writing/changing additional personal information | 3 | 1 | 6 | None | uploading photo |
+| Loan | sending notification | 4 | 3 | 6 | None | server notification
 
 
 # Testing Plan
