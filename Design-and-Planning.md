@@ -7,6 +7,10 @@
 Rev. 1.0 2019-10-15 - Initial version
 Rev. 1.1 2019-10-17 - (1) Add whole document structure (2) Complete REST API and Model (3) Add several components
 Rev. 1.2 2019-10-17 - Add profile, review(list), loan(list) components
+Rev. 1.3 2019-10-17 - (1) Change loan(list) into completed-loan(list) (2) Add loan(list), create-loan, loan-information components
+Rev. 1.4 2019-10-17 - Add revision history
+Rev. 1.5 2019-10-18 - Add frontend relations img
+Rev. 1.6 2019-10-18 - (1) Modify frontend relations img (2) Update revision history
 ```
 
 ----
@@ -121,7 +125,8 @@ Please update the diagram above
 
 ### Frontend Relations
 
-![components_relations](https://user-images.githubusercontent.com/25783415/67033614-1d6f7700-f151-11e9-9e70-9e6bc1cb3424.png)
+![components_relations](https://user-images.githubusercontent.com/25783415/67034454-ae931d80-f152-11e9-9903-e72cc8e11d33.png)
+
 
 
 
