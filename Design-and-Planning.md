@@ -6,6 +6,7 @@
 ```
 Rev. 1.0 2019-10-15 - Initial version
 Rev. 1.1 2019-10-17 - (1) Add whole document structure (2) Complete REST API and Model (3) Add several components
+Rev. 1.2 2019-10-17 - Add profile, review(list), loan(list) components
 ```
 
 ----
