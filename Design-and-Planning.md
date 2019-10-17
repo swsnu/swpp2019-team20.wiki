@@ -121,9 +121,7 @@ Please update the diagram above
 
 ### Frontend Relations
 
-```
-Please add a frontend component relation diagram here...!
-```
+![components_relations](https://user-images.githubusercontent.com/25783415/67033614-1d6f7700-f151-11e9-9e70-9e6bc1cb3424.png)
 
 
 
