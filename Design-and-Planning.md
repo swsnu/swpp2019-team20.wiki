@@ -11,6 +11,8 @@ Rev. 1.3 2019-10-17 - (1) Change loan(list) into completed-loan(list) (2) Add lo
 Rev. 1.4 2019-10-17 - Add revision history
 Rev. 1.5 2019-10-18 - Add frontend relations img
 Rev. 1.6 2019-10-18 - (1) Modify frontend relations img (2) Update revision history
+Rev. 1.7 2019-10-18 - Add implementation plan
+Rev. 1.8 2019-10-18 - Add view image and explanation
 ```
 
 ----
@@ -34,9 +36,42 @@ The diagram above shows the specific fields in each table and the reference rela
 
 # View
 
+![req](https://user-images.githubusercontent.com/17061663/66247985-63453c00-e75c-11e9-9443-20e6f8b0b78a.jpeg)
 
+1. Index page(`/`)  
+   - before login
+     - click 'login' button leading to sign in page
+     - click 'join us' button leading to sign up page
+     - click github icon leading to github repository
+   - after login
+     - click '(username)' button leading to profile page
+     - open side navigation for searching users
+       - search user by user id and view
+     - view list of loans the user participate in
+     - click a loan list item to view detailed information
+       - list of participants and their payments are shown
+       - if the loan is completed, statistics of payments are shown
+     - click '+' button to open a loan-create sheet
+       - add participants by clicking 'add a user' button
+       - write deadline of the repay
+       - set additional options of the loan
 
-
+2. Login page(`/login`)
+   - sign in page
+     - write ID and password
+     - click 'login' button with valid ID and password leading to index page(after login)
+     - click 'register' button leading to sign up page
+   - sign up page
+     - write information for register
+     - click 'submit' button to register
+   
+3. Profile page(`/profile`)
+   - view and change personal information
+   - check user's credit rating and charge
+   - view completed loans that the user participated in
+     - can filter loans by date
+   - view other people's review about the user
+     - can filter positive/negative reviews
 
 
 # Design Details
