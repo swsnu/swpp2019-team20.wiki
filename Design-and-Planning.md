@@ -14,6 +14,7 @@ Rev. 1.6 2019-10-18 - (1) Modify frontend relations img (2) Update revision hist
 Rev. 1.7 2019-10-18 - Add implementation plan
 Rev. 1.8 2019-10-18 - Add view image and explanation
 Rev. 1.9 2019-10-19 - Fix typos in Model description
+Rev. 1.10 2019-10-19 - Added system architecture and testing plan
 ```
 
 ----
@@ -22,8 +23,15 @@ Rev. 1.9 2019-10-19 - Fix typos in Model description
 
 # System Architecture
 
+![sysarch.svg](https://i.imgur.com/yQNyoKb.png)
 
+Our system architecture consists of two major pieces, the **frontend** and the **backend**.
 
+The **backend** exposes only a RESTful API, where clients may send requests to access and modify the underlying database. The API exposed by the backend and the concrete structure of the model is described later in this document. The actual user requests may be forwarded by a reverse proxy from a more robust HTTP server appliation, such as nginx.
+
+The **frontend** will be implemented with React to create a SPA. The user will access the application through their browser, and whenever the application requires information from the backend or otherwise needs to update it (for instance, checking the user credentials or retrieving the list of loans. Overall, the user interface and the logic will be organized into components, each with their own state. The components may send requests to the backend on behalf of the user in order to implement their functionality, and the user may navigate between the different screens and the components.
+
+Ensuring the security of the application will be a shared responsibility between both the frontend and the backend, where the backend will provide the CSRF tokens and the frontend needs to ensure that these tokens are sent in subsequent requests. Also, validating user input will be done at both ends, at the frontend to provide instant user feedback, but also at the backend to ensure actual security.
 
 # Model
 
@@ -201,3 +209,15 @@ The detailed plan for each implementation phase is as follows.
 
 
 # Testing Plan
+
+We shall employ many levels of the testing pyramid in order to ensure the correct function of our application and for rapid development.
+
+## Frontend
+
+The frontend will have each component and each minor functionality of each component unit tested, in order to ensure that the features we have added work correctly and in order to rapidly detect regressions. In order to be able to do this, we shall use the jest testing framework along with enzyme in order to facilitate the tests. We shall also have end-to-end tests which test the entire frontend on a browser to ensure the correct functioning of our application.
+
+## Backend
+
+Each view and model, along with the interfaces they expose to other parts of the system (especially the public APIs) shall be tested extensively. We shall create unit tests that test each individual piece of code with external interfaces mocked out, and then we shall perform integration tests to make sure that the API as a whole does function when each individual piece is connected to each other. The tests will be written using the python `unittest` module, along with any of the testing utilities provided by Django itself.
+
+Overall, we will follow TDD principles whenever possible, providiing tests for every new feature and bug fix we commit. Furthermore, we will set up a CI/CD pipeline to automatically execute the tests on every commit, in order to allow us to make fast and informed decisions on whether a changeset is ready to be merged or if it requires further work to match our quality standards. We will also use a code coverage tracking tool like coveralls in order to detect any trends in our code and allow us to react rapidly to any changes that occur.
