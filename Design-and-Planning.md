@@ -80,9 +80,7 @@ The diagram above shows the specific fields in each table and the reference rela
 
 <img width="960" alt="component_table_ver7" src="https://user-images.githubusercontent.com/42795430/66965062-6244d080-f0b3-11e9-88d5-ede272ed4d98.png">
 
-```
-Please update the diagram above
-```
+The diagram above shows an overview of the component structure. The details will be followed below.
 
 ### Frontend Components
 
