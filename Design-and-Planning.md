@@ -13,6 +13,7 @@ Rev. 1.5 2019-10-18 - Add frontend relations img
 Rev. 1.6 2019-10-18 - (1) Modify frontend relations img (2) Update revision history
 Rev. 1.7 2019-10-18 - Add implementation plan
 Rev. 1.8 2019-10-18 - Add view image and explanation
+Rev. 1.9 2019-10-19 - Fix typos in Model description
 ```
 
 ----
@@ -28,7 +29,7 @@ Rev. 1.8 2019-10-18 - Add view image and explanation
 
 ![스크린샷 2019-10-17 오전 2 10 03](https://user-images.githubusercontent.com/17061663/66942097-40cbf080-f083-11e9-85d3-e260c54e7e39.png)
 
-The diagram above shows the specific fields in each table and the reference relations. `1` and `*` right beside the field name is a symbol representing the entity relation. For example, if the endpoints of the connecting line each have `1` and `*`, it means that it is a 1:N relation. In the same manner, a mapping between `1` and `1` is 1:1 relation.
+The diagram above shows the specific fields in each table and the reference relations. `1` and `*` right beside the field names are the symbols representing the entity relations. For example, if the endpoints of a connecting line each have `1` and `*`, it means that it is a 1:N relation. In the same manner, a mapping between `1` and `1` is 1:1 relation. All of these models will be implemented in `models.py` of Django framework.
 
 
 
