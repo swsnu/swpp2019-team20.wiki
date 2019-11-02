@@ -15,6 +15,7 @@ Rev. 1.7 2019-10-18 - Add implementation plan
 Rev. 1.8 2019-10-18 - Add view image and explanation
 Rev. 1.9 2019-10-19 - Fix typos in Model description
 Rev. 1.10 2019-10-19 - Added system architecture and testing plan
+Rev. 2.0 2019-11-2 - Fix RESTful API list
 ```
 
 ----
@@ -178,7 +179,7 @@ The diagram above shows an overview of the component structure. The details will
 
 ### REST API
 
-<img width="740" alt="스크린샷 2019-10-16 오전 3 34 31" src="https://user-images.githubusercontent.com/17061663/66859246-e3be3500-efc5-11e9-8880-cd2a2852b945.png">
+<img width="933" alt="스크린샷 2019-11-02 오후 5 47 48" src="https://user-images.githubusercontent.com/17061663/68068565-84b83880-fd99-11e9-9ebb-e9a84a0f49e1.png">
 
 The diagram above shows the whole API list of the service. All of the Django models will be made before the sprint#4, and we will make the Django views function that provides API to frontend when we make the corresponding pages.
 
