@@ -16,7 +16,7 @@ Rev. 1.8 2019-10-18 - Add view image and explanation
 Rev. 1.9 2019-10-19 - Fix typos in Model description
 Rev. 1.10 2019-10-19 - Added system architecture and testing plan
 Rev. 2.0 2019-11-2 - Fix RESTful API list
-Rev. 3.0 2019-11-16 - Fix RESTfuk API list (add 'account/user')
+Rev. 3.0 2019-11-16 - Fix RESTful API list (add 'account/user')
 ```
 
 ----
