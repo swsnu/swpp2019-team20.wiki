@@ -2,9 +2,9 @@
 
 [Google Docs](https://docs.google.com/presentation/d/156WHT6rIYn5o37NtJXTcZUh-bOAznCv-eBbKXFeP0DE/edit?usp=sharing) for the presentation
 
-> Write short (less than 1 page) mid presentation demo plans
+# Plan
 
-# Features to demo
+## Features to demo
 
 - index page before login (CSS will be applied)
 - index page after login (no CSS)
@@ -13,7 +13,7 @@
 - Confirming the payback completion
 - My Page
 
-# Exceptions
+## Exceptions
 
 > These features will not be implemented
 
