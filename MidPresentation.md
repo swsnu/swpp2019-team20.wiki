@@ -1,3 +1,7 @@
+# Presentation PPT
+
+[Google Docs](https://docs.google.com/presentation/d/156WHT6rIYn5o37NtJXTcZUh-bOAznCv-eBbKXFeP0DE/edit?usp=sharing) for the presentation
+
 > Write short (less than 1 page) mid presentation demo plans
 
 # Features to demo
